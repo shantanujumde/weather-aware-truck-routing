@@ -4,6 +4,8 @@ Enter an origin, a destination, a departure time and a load weight. The app comp
 routes, checks the forecast along each one for the time the truck will be there, and recommends the
 safest.
 
+**Live app:** https://truck-weather-routing-five.vercel.app
+
 ![Three routes from Chicago to Denver, coloured by risk, with Route A recommended](docs/screenshots/recommendation.png)
 
 - Checks wind, rain and snow every 10, 25 or 50 miles and rates each stretch Low, Moderate, High,
